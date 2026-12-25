@@ -1,7 +1,16 @@
 import type { Certification } from "../types/certifications"
 
 export const CERTIFICATIONS: Certification[] = [
-  // ── Cyber Warfare Labs (1) ────────────────────────────────────────────────
+  // ── Cyber Warfare Labs (2) ────────────────────────────────────────────────
+  {
+    title: "Certified Blue Team Fundamentals (BTF)",
+    issuer: "Cyber Warfare Labs",
+    issuerLogoURL: "/logos/cyberwarfarelabs.png",
+    issueDate: "2026-10-27",
+    credentialID: "6ae0b565f88c7cc4d4005396",
+    credentialURL:
+      "https://labs.cyberwarfare.live/credential/achievement/6ae0b565f88c7cc4d4005396",
+  },
   {
     title: "Certified Cyber Security Analyst (C3SA)",
     issuer: "Cyber Warfare Labs",
