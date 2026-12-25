@@ -79,6 +79,15 @@ const dictionary = {
       receivedInGrade: "Received in Grade",
       openReferenceAttachment: "Open Reference Attachment",
     },
+    recognitions: {
+      title: "Security Recognitions",
+      callout:
+        "Official appreciations from government agencies for responsible vulnerability disclosure.",
+      issuer: "Issuer",
+      date: "Issued on",
+      certificateNumber: "Certificate Number",
+      viewCertificate: "View Certificate",
+    },
     publications: {
       title: "Publications",
       journal: "Journal",
@@ -246,6 +255,15 @@ const dictionary = {
       awardedIn: "Diraih pada",
       receivedInGrade: "Tingkat Penghargaan",
       openReferenceAttachment: "Buka Lampiran Referensi",
+    },
+    recognitions: {
+      title: "Security Recognitions",
+      callout:
+        "Apresiasi resmi dari instansi pemerintah atas pelaporan kerentanan keamanan secara bertanggung jawab.",
+      issuer: "Penerbit",
+      date: "Diterbitkan pada",
+      certificateNumber: "Nomor Sertifikat",
+      viewCertificate: "Lihat Sertifikat",
     },
     publications: {
       title: "Publikasi",

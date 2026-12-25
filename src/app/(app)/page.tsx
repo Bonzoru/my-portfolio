@@ -14,6 +14,14 @@ const Awards = dynamic(
   { ssr: true }
 )
 
+const SecurityRecognitions = dynamic(
+  () =>
+    import("@/features/portfolio/components/recognitions").then(
+      (m) => m.SecurityRecognitions
+    ),
+  { ssr: true }
+)
+
 const Publications = dynamic(
   () =>
     import("@/features/portfolio/components/publications").then(
@@ -59,6 +67,9 @@ export default function Page() {
       <SectionSeparator />
 
       <Awards />
+      <SectionSeparator />
+
+      <SecurityRecognitions />
       <SectionSeparator />
 
       <Publications />
