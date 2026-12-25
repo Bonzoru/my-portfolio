@@ -96,6 +96,78 @@ const GALLERY_ITEMS: GalleryItem[] = [
     highlight: "Final Round · Rise The Ranger 2 Satsiber TNI",
     highlightId: "Babak Final · Rise The Ranger 2 Satsiber TNI",
   },
+  {
+    src: "/recognitions/dpmptsp-bdl-243.jpg",
+    category: "certificates",
+    title: "IDOR & Account Lockout Bypass via Unicode Normalization",
+    titleId: "IDOR & Account Lockout Bypass via Unicode Normalization",
+    date: "18 Dec 2026",
+    aspect: "landscape",
+    description:
+      "Certificate of appreciation from DPMPTSP Kota Bandar Lampung for responsibly disclosing Insecure Direct Object Reference (IDOR) and Account Lockout Bypass via Unicode Normalization vulnerabilities.",
+    descriptionId:
+      "Sertifikat apresiasi dari DPMPTSP Kota Bandar Lampung atas pelaporan bertanggung jawab celah Insecure Direct Object Reference (IDOR) dan Account Lockout Bypass via Unicode Normalization.",
+    highlight: "AP/243/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+    highlightId: "AP/243/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+  },
+  {
+    src: "/recognitions/dpmptsp-bdl-242.jpg",
+    category: "certificates",
+    title:
+      "Cross-Application Session Reuse, BOLA & Ineffective Login Throttling",
+    titleId:
+      "Cross-Application Session Reuse, BOLA & Ineffective Login Throttling",
+    date: "18 Dec 2026",
+    aspect: "landscape",
+    description:
+      "Certificate of appreciation from DPMPTSP Kota Bandar Lampung for responsibly disclosing Cross-Application Session Reuse, Broken Object Authorization, and Ineffective Login Attempt Throttling vulnerabilities.",
+    descriptionId:
+      "Sertifikat apresiasi dari DPMPTSP Kota Bandar Lampung atas pelaporan bertanggung jawab celah Cross-Application Session Reuse, Broken Object Authorization, dan Ineffective Login Attempt Throttling.",
+    highlight: "AP/242/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+    highlightId: "AP/242/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+  },
+  {
+    src: "/recognitions/dpmptsp-bdl-241.jpg",
+    category: "certificates",
+    title: "PII Enumeration & Broken Access Control",
+    titleId: "PII Enumeration & Broken Access Control",
+    date: "15 Dec 2026",
+    aspect: "landscape",
+    description:
+      "Certificate of appreciation from DPMPTSP Kota Bandar Lampung for responsibly disclosing PII Enumeration and Broken Access Control vulnerabilities.",
+    descriptionId:
+      "Sertifikat apresiasi dari DPMPTSP Kota Bandar Lampung atas pelaporan bertanggung jawab celah PII Enumeration dan Broken Access Control.",
+    highlight: "AP/241/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+    highlightId: "AP/241/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+  },
+  {
+    src: "/recognitions/dpmptsp-bdl-240.jpg",
+    category: "certificates",
+    title: "Stored HTML Injection & Blind SSRF via TCPDF",
+    titleId: "Stored HTML Injection & Blind SSRF via TCPDF",
+    date: "15 Dec 2026",
+    aspect: "landscape",
+    description:
+      "Certificate of appreciation from DPMPTSP Kota Bandar Lampung for responsibly disclosing Stored HTML Injection and Blind SSRF via TCPDF vulnerabilities.",
+    descriptionId:
+      "Sertifikat apresiasi dari DPMPTSP Kota Bandar Lampung atas pelaporan bertanggung jawab celah Stored HTML Injection dan Blind SSRF via TCPDF.",
+    highlight: "AP/240/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+    highlightId: "AP/240/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+  },
+  {
+    src: "/recognitions/dpmptsp-bdl-239.jpg",
+    category: "certificates",
+    title: "Unprotected Legacy API Copies (BOLA, IDOR & Unauth Submission)",
+    titleId: "Unprotected Legacy API Copies (BOLA, IDOR & Unauth Submission)",
+    date: "15 Dec 2026",
+    aspect: "landscape",
+    description:
+      "Certificate of appreciation from DPMPTSP Kota Bandar Lampung for responsibly disclosing Unprotected Legacy API Copies (BOLA Listing, IDOR, & Unauthenticated Submission) vulnerabilities.",
+    descriptionId:
+      "Sertifikat apresiasi dari DPMPTSP Kota Bandar Lampung atas pelaporan bertanggung jawab celah Unprotected Legacy API Copies (BOLA Listing, IDOR, & Unauthenticated Submission).",
+    highlight: "AP/239/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+    highlightId: "AP/239/DPMPTSP-BDL/XII/2026 · DPMPTSP Kota Bandar Lampung",
+  },
 ]
 
 function getGalleryJsonLd() {
